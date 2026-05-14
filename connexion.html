@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <div class="phraseAccueil">
+        <h1>Bienvenue chez <span>YARWAY GRAPH</span>,</h1>
+        <h2>Veuillez remplir le formulaire !!!</h2>
+    </div>
+
+    <!-- <div class="formulaire">
+            <div class="input-class">
+                <h2>Connectez-vous</h2>
+                <div class="input-container">
+                    <input type="email"  required>
+                    <label for="email">Email</label>
+                </div>
+
+                <div class="input-container">
+                    <input type="password"  required autocomplete="off">
+                    <label for="email">Password</label>
+                </div>
+                
+                <button>Se connecter</button>
+                <div class="rappel">
+                     <input type="checkbox">
+                     <label for="checkbox">Se rappeler de moi</label>
+                </div>
+            </div>
+    </div> -->
+
+
+    <form id="formulaire" action="https://formspree.io/f/mojrzjzj" method="post">
+        <h2>Formulaire</h2>
+        <input id="email" type="email" name="email" placeholder="Entrez votre email" required>
+        <textarea id="message" name="message" placeholder="Saisir votre message ici" required></textarea>
+        <button id="envoyer" type="submit">Envoyer</button>
+        <p id="resultat">Resultat</p>
+    </form>
+    
+</body>
+</html>
